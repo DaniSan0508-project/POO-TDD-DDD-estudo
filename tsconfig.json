@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "target": "es2020", /* Qual versão do JS usar no final */
+        "module": "commonjs", /* Qual o sistema de módulos (padrão do Node) */
+        "outDir": "./dist", /* Onde salvar o código JS compilado */
+        "rootDir": "./src", /* Onde está nosso código TS fonte */
+        "esModuleInterop": true, /* Ajuda na compatibilidade entre módulos */
+        "strict": true /* Habilita checagens mais rigorosas de tipo */
+    }
+}
